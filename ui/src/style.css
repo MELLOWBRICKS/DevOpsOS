@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@import '@vue-flow/core/dist/style.css';
+@import '@vue-flow/core/dist/theme-default.css';
+@import '@vue-flow/controls/dist/style.css';
+@import '@vue-flow/minimap/dist/style.css';
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}
+
+/* Glassmorphism panel styling */
+.glass-panel {
+  background: rgba(22, 27, 34, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(48, 54, 61, 0.8);
+}
+
+.glass-card {
+  background: rgba(22, 27, 34, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(48, 54, 61, 0.6);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  background: rgba(33, 38, 45, 0.9);
+  border-color: rgba(88, 166, 255, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.5);
+}
+
+/* Vue flow dark theme tweaks */
+.vue-flow__edge-path {
+  stroke: #58a6ff !important;
+  stroke-width: 2.5 !important;
+}
+
+.vue-flow__edge.selected .vue-flow__edge-path {
+  stroke: #79c0ff !important;
+  stroke-width: 3.5 !important;
+}
+
+.vue-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  background: #58a6ff !important;
+  border: 2px solid #0d1117 !important;
+  border-radius: 50% !important;
+}
+
+.vue-flow__controls {
+  background: rgba(22, 27, 34, 0.8) !important;
+  border: 1px solid #30363d !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.vue-flow__controls-button {
+  background: transparent !important;
+  border-bottom: 1px solid #30363d !important;
+  color: #c9d1d9 !important;
+}
+
+.vue-flow__controls-button:hover {
+  background: #21262d !important;
+}

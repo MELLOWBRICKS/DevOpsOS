@@ -1,0 +1,33 @@
+# Binaries
+devopsos-server
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+__debug_bin
+
+# Node.js
+ui/node_modules/
+node_modules/
+.npm/
+
+# Logs & Runtime data
+*.log
+logs/
+/logs/
+/db/
+/out/
+/sql/
+devopsos-data/
+.devopsos/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
