@@ -64,5 +64,6 @@ This file tracks all modifications, implementations, additions, and updates made
 - **Action:** Implemented node deletion capability in `NodeDetailDrawer.vue` and `CanvasView.vue` (removing the selected node and its connected wires from the canvas model).
 - **Action:** Upgraded `service/devopsos/runner.go` to execute authentic local shell, Docker (`docker compose up`), Terraform (`terraform init/apply/plan/destroy`), and Jenkins trigger commands on the host, capturing real system stdout/stderr and exit codes (PRD §12).
 - **Action:** Deployed DevOpsOS server as persistent systemd user service (`devopsos.service`) on `http://localhost:8080`.
-- **Action:** Prepared and sanitized `.gitignore` for clean initial GitHub repository commit and push.
-- **Status:** All updates verified and active on `http://localhost:8080`.
+- **Action:** Prepared and sanitized `.gitignore` for clean repository deployment.
+- **Action:** Initialized Git repository, committed clean v1.0.0 release, and pushed to remote `git@github.com:MELLOWBRICKS/DevOpsOS.git` (main branch).
+- **Status:** All updates verified, running on `http://localhost:8080`, and pushed to GitHub.
