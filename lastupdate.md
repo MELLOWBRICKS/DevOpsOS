@@ -66,4 +66,5 @@ This file tracks all modifications, implementations, additions, and updates made
 - **Action:** Deployed DevOpsOS server as persistent systemd user service (`devopsos.service`) on `http://localhost:8080`.
 - **Action:** Prepared and sanitized `.gitignore` for clean repository deployment.
 - **Action:** Initialized Git repository, committed clean v1.0.0 release, and pushed to remote `git@github.com:MELLOWBRICKS/DevOpsOS.git` (main branch).
+- **Action:** Replaced original CasaOS README with comprehensive DevOpsOS project documentation in `README.md`.
 - **Status:** All updates verified, running on `http://localhost:8080`, and pushed to GitHub.
